@@ -1,0 +1,22 @@
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Results
+result/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# private info
+manual-cli.md
