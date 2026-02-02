@@ -219,15 +219,6 @@ The application uses a multi-layer approach to handle DNS changes during MemoryD
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
-**Expected Results by Data Size:**
-
-| Data Size | Total Upgrade Time | Client Disconnect Time |
-|-----------|-------------------|----------------------|
-| 1 GB | ~5-10 minutes | 0-15 seconds |
-| 2 GB | ~15-20 minutes | 0-15 seconds |
-| 6 GB | ~25-40 minutes | 0-15 seconds |
-| 50 GB | ~60-120 minutes | 0-15 seconds |
-
 ### Test Result Analysis: Zero Disconnect Time
 
 In optimal conditions, the client disconnect time can be **0 seconds**. This occurs when Lettuce's failover handling is faster than the application's heartbeat interval.

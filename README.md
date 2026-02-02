@@ -280,15 +280,6 @@ DNS RESOLUTION STATISTICS:
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
-#### Expected Results by Data Size
-
-| Data Size | Total Upgrade Time | Client Disconnect Time |
-|-----------|-------------------|----------------------|
-| 1 GB | ~5-10 minutes | 0-15 seconds |
-| 2 GB | ~15-20 minutes | 0-15 seconds |
-| 6 GB | ~25-40 minutes | 0-15 seconds |
-| 50 GB | ~60-120 minutes | 0-15 seconds |
-
 The disconnect time stays relatively constant because the **switchover is a metadata operation** (DNS update), not a data operation.
 
 ### Why Disconnect Time Can Be Zero
